@@ -1,0 +1,6 @@
+Date,Time,Event ID,Level,Source,Message,Computer,User
+01/20/2026,10:00:01 AM,1001,Information,Service Control Manager,Service started successfully,DESKTOP-01,admin
+01/20/2026,10:05:23 AM,2002,Error,Disk,Disk full on C: drive,DESKTOP-01,system
+01/20/2026,10:10:45 AM,1002,Warning,Network,Connection dropped,DESKTOP-01,admin
+01/20/2026,10:15:00 AM,1003,Information,Service Control Manager,Service stopped,DESKTOP-01,admin
+01/20/2026,10:20:12 AM,2003,Error,Application,Unhandled exception,DESKTOP-01,admin
